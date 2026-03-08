@@ -1,0 +1,71 @@
+<!-- Mobile Top Bar (sm:hidden — only visible on small screens) -->
+<header
+    class="fixed top-0 left-0 right-0 z-30 flex items-center h-14 px-4 bg-white border-b border-gray-200 sm:hidden dark:bg-gray-900 dark:border-gray-700">
+    <button data-drawer-target="default-sidebar" data-drawer-toggle="default-sidebar"
+        aria-controls="default-sidebar" type="button"
+        class="inline-flex items-center justify-center p-2 text-gray-500 rounded-lg hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600">
+        <span class="sr-only">Open sidebar</span>
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+            <path clip-rule="evenodd" fill-rule="evenodd"
+                d="M2 4.75A.75.75 0 012.75 4h14.5a.75.75 0 010 1.5H2.75A.75.75 0 012 4.75zm0 10.5a.75.75 0 01.75-.75h7.5a.75.75 0 010 1.5h-7.5a.75.75 0 01-.75-.75zM2 10a.75.75 0 01.75-.75h14.5a.75.75 0 010 1.5H2.75A.75.75 0 012 10z" />
+        </svg>
+    </button>
+    <span class="ms-3 text-sm font-semibold text-gray-900 dark:text-white">Customer CRM</span>
+</header>
+
+<!-- Sidebar -->
+<aside id="default-sidebar"
+    class="fixed top-0 left-0 z-40 w-64 h-screen transition-transform -translate-x-full sm:translate-x-0"
+    aria-label="Sidebar">
+    <div class="h-full flex flex-col bg-white border-r border-gray-200 dark:bg-gray-900 dark:border-gray-700">
+
+        <!-- Logo / Brand -->
+        <div class="flex items-center gap-3 px-5 py-5 border-b border-gray-200 dark:border-gray-700">
+            <div class="flex items-center justify-center w-8 h-8 bg-blue-600 rounded-lg">
+                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" />
+                    <path fill-rule="evenodd"
+                        d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z"
+                        clip-rule="evenodd" />
+                </svg>
+            </div>
+            <span class="text-sm font-semibold text-gray-900 dark:text-white">Customer CRM</span>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="flex-1 px-3 py-4 overflow-y-auto">
+            <p class="px-3 mb-2 text-xs font-semibold text-gray-400 uppercase tracking-wider dark:text-gray-500">Menu</p>
+            <ul class="space-y-1">
+                <li>
+                    <a routerLink="/dashboard/overview"
+                        class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-blue-600 bg-blue-50 rounded-lg dark:bg-blue-900/30 dark:text-blue-400">
+                        <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5Zm0 8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-5Zm10-8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5Zm0 8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-2Z" />
+                        </svg>
+                        Overview
+                    </a>
+                </li>
+                <li>
+                    <a routerLink="/dashboard/customer"
+                        class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-gray-700 rounded-lg hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700">
+                        <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+                                d="M4.5 17H4a1 1 0 0 1-1-1 3 3 0 0 1 3-3h1m0-3.05A2.5 2.5 0 1 1 9 5.5M19.5 17h.5a1 1 0 0 0 1-1 3 3 0 0 0-3-3h-1m0-3.05a2.5 2.5 0 1 0-2-4.45m.5 13.5h-7a1 1 0 0 1-1-1 3 3 0 0 1 3-3h3a3 3 0 0 1 3 3 1 1 0 0 1-1 1Zm-1-9.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z" />
+                        </svg>
+                        Customers
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </div>
+</aside>
+
+<!-- Main Content -->
+<!-- pt-14: clears the fixed 56px mobile topbar; removed on sm+ -->
+<main class="sm:ml-64 min-h-screen bg-gray-50 dark:bg-gray-900">
+    <div class="pt-14 sm:pt-0 px-4 sm:px-6 py-6">
+        <router-outlet></router-outlet>
+    </div>
+</main>

@@ -9,5 +9,16 @@
 </head>
 <body>
   <app-root></app-root>
+  <script>
+    // Re-initialize Flowbite every time Angular updates the DOM
+    // so that data-modal-*, data-drawer-* etc. work after route changes.
+    document.addEventListener('DOMContentLoaded', function () {
+      new MutationObserver(function () {
+        if (typeof initFlowbite === 'function') {
+          initFlowbite();
+        }
+      }).observe(document.body, { childList: true, subtree: true });
+    });
+  </script>
 </body>
 </html>

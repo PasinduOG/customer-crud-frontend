@@ -1,12 +1,16 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, OnInit } from '@angular/core';
+import { initFlowbite } from 'flowbite';
+import { Dashboard } from "./page/dashboard/dashboard";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Dashboard],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('customer-crud-frontend');
+export class App implements OnInit {
+  
+  ngOnInit(): void {
+    initFlowbite();
+  }
 }
